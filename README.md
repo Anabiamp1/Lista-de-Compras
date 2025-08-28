@@ -1,7 +1,7 @@
+<h1 align="center">
+📜 Lista de Compras
+</h1>
 
-![Descricao da sua imagem](https://imgur.com/C8TfWXc.png)
-
-# Titulo do projeto
 
 Aplicação web de lista de compras para o curso de construção de páginas dinâmicas com JavaScript.
 
@@ -9,7 +9,7 @@ Aplicação web de lista de compras para o curso de construção de páginas din
 
 A aplicação permite inserir itens em uma lista de forma dinâmica, permitindo a exclusão e edição dos mesmos. Os itens terão o nome e também a data e horário que foram criados. Também é possível selecionar um checkbox para informar que o item foi comprado.
 
-![Inserção no campo de digitação do valor ração de gato, após, é clicado no botão de edição, onde é aberto um popup para digitar o novo do nome item, que foi digitado ração de cachorro. Em seguida, é clicado no botão de exclusão, e o item é excluído.](https://imgur.com/isPj7Xf.gif)
+![Image](https://github.com/user-attachments/assets/138edf67-abc8-457a-808d-6580ecd4de45)
 
 ## ✔️ Técnicas e tecnologias utilizadas
 
@@ -21,7 +21,7 @@ As técnicas e tecnologias utilizadas pra isso são:
 
 ## 📁 Acesso ao projeto
 
-Você pode [acessar o código fonte do projeto inicial](https://github.com/alura-cursos/3801-javascript-para-web/tree/projeto-base) ou [baixá-lo](https://github.com/alura-cursos/3801-javascript-para-web/archive/refs/heads/projeto-base.zip).
+Você pode [acessar o código fonte do projeto inicial](https://github.com/Anabiamp1/Lista-de-Compras) ou [baixá-lo](https://github.com/Anabiamp1/Lista-de-Compras.git).
 
 ## 🛠️ Abrir e rodar o projeto
 
@@ -34,3 +34,4 @@ Após baixar o projeto, você pode abrir com o Visual Studio Code. Para isso, no
 Ao finalizar esses passos, você pode executar a aplicação com a extensão Live Server 🏆 
 
 
+Made with ❤️ by AnaBiamp1 👋🏻 [Clique aqui ](https://github.com/Anabiamp1)
